@@ -74,9 +74,9 @@ export const THEMES: LevelTheme[] = [
     specialFX: 'bubbles',
   },
 
-  // ── LEVEL 5-6 : NEON CITY ──────────────────────────────────────────────────
+  // ── LEVEL 5-6 : VILLE POURPRE ──────────────────────────────────────────────
   {
-    id: 'neon', name: 'VILLE NEON', subtitle: 'La jungle urbaine',
+    id: 'neon', name: 'VILLE POURPRE', subtitle: 'La jungle urbaine',
     bgImage: './bg/neon.jpg',
     bgTint: 'rgba(10,0,20,0.40)',
     floorColor: '#550044', ceilColor: '#aa0088',
@@ -91,7 +91,7 @@ export const THEMES: LevelTheme[] = [
     hookColor: '#ffccee', hookGlow: '#ff00aa',
     particleColor: '#ff44cc',
     musicKey: 3, musicMode: 'phrygian', bpmBase: 130,
-    ambientDesc: 'Les rues trempées pulsent de lumière néon',
+    ambientDesc: 'Les rues trempées brillent de mille reflets',
     nebulaColors: ['80,0,60','40,0,80','100,0,40'],
     scanlineAlpha: 0.055, vignetteColor: '10,0,20',
     specialFX: 'rain',
